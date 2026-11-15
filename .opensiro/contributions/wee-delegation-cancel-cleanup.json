@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "wee-delegation-cancel-cleanup",
+  "original_repository": "leprachuan/Wee-Orchestrator",
+  "legacy_sources": [
+    "https://github.com/opensiro/upstream-old/blob/5e641ec9401b40800080791b2e490491522b1734/data/assessment-candidate-batches/2026-11-10-23.json",
+    "https://github.com/opensiro/upstream-old/blob/5e641ec9401b40800080791b2e490491522b1734/pilots/wee-delegation-s2/CONTRIBUTION_HANDOFF.md"
+  ],
+  "title": "Clean up temporary delegation identity on dispatch failure",
+  "work_state": "BLOCKED",
+  "next_action": "Unpublished native technical packet; no external publication or engineering until owner RESUME and exact-action authorization",
+  "source_revision": "4f34d5737910098c79f2ee42d0f3f383cfca830f",
+  "native_evidence": [
+    "https://github.com/opensiro/upstream-old/blob/5e641ec9401b40800080791b2e490491522b1734/pilots/wee-delegation-s2/CONTRIBUTION_HANDOFF.md",
+    "https://github.com/opensiro/upstream-old/blob/5e641ec9401b40800080791b2e490491522b1734/pilots/wee-delegation-s2/native-fix.patch"
+  ],
+  "work_branches": [],
+  "external_prs": [],
+  "last_event_id": null
+}
